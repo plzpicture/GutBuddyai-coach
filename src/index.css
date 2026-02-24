@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 100% 97%;
+    --foreground: 0 1% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 1% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 1% 20%;
+
+    --primary: 210 52% 67%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 330 100% 92%;
+    --secondary-foreground: 0 1% 20%;
+
+    --muted: 30 33% 93%;
+    --muted-foreground: 0 1% 45%;
+
+    --accent: 150 52% 81%;
+    --accent-foreground: 0 1% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 90%;
+    --input: 30 20% 88%;
+    --ring: 210 52% 67%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 30 100% 97%;
+    --sidebar-foreground: 0 1% 20%;
+    --sidebar-primary: 210 52% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 52% 81%;
+    --sidebar-accent-foreground: 0 1% 20%;
+    --sidebar-border: 30 20% 90%;
+    --sidebar-ring: 210 52% 67%;
+
+    --gut-green: 142 60% 55%;
+    --gut-yellow: 45 93% 58%;
+    --gut-red: 0 84% 60%;
+    --gut-blue: 210 52% 67%;
+    --gut-pink: 330 100% 92%;
+    --gut-mint: 150 52% 81%;
+    --gut-peach: 25 100% 88%;
+    --gut-lavender: 270 50% 80%;
+  }
+
+  .dark {
+    --background: 0 1% 12%;
+    --foreground: 30 33% 93%;
+
+    --card: 0 1% 16%;
+    --card-foreground: 30 33% 93%;
+
+    --popover: 0 1% 16%;
+    --popover-foreground: 30 33% 93%;
+
+    --primary: 210 52% 67%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 330 40% 25%;
+    --secondary-foreground: 330 100% 92%;
+
+    --muted: 0 1% 22%;
+    --muted-foreground: 30 15% 60%;
+
+    --accent: 150 30% 25%;
+    --accent-foreground: 150 52% 81%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 1% 22%;
+    --input: 0 1% 22%;
+    --ring: 210 52% 67%;
+
+    --sidebar-background: 0 1% 12%;
+    --sidebar-foreground: 30 33% 93%;
+    --sidebar-primary: 210 52% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 30% 25%;
+    --sidebar-accent-foreground: 150 52% 81%;
+    --sidebar-border: 0 1% 22%;
+    --sidebar-ring: 210 52% 67%;
+
+    --gut-green: 142 50% 45%;
+    --gut-yellow: 45 80% 50%;
+    --gut-red: 0 70% 50%;
+    --gut-blue: 210 52% 67%;
+    --gut-pink: 330 40% 35%;
+    --gut-mint: 150 30% 35%;
+    --gut-peach: 25 60% 40%;
+    --gut-lavender: 270 35% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', 'Nunito', system-ui, sans-serif;
+  }
+}

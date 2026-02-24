@@ -1,0 +1,10 @@
+project_id = "mpxdumsltaibaevpyfmu"
+
+[functions.chat-with-ai]
+verify_jwt = false
+
+[functions.analyze-meal]
+verify_jwt = false
+
+[functions.daily-insight]
+verify_jwt = false
